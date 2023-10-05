@@ -8,6 +8,7 @@ These representations are then used to find and recommend similar articles based
 
 
 ## Key Features:
+
 - **Data Preprocessing:** Process raw articles by removing stopwords, punctuation, and lemmatizing words.
 
 - **Model Training:** Train a Word2Vec model to understand the semantic meaning of words in the articles.
